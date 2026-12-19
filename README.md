@@ -23,14 +23,13 @@ Estudante de Engenharia de Software no **IFG – Câmpus Inhumas**, em busca do 
   <img src="https://skillicons.dev/icons?i=ai,ps&theme=dark" alt="Illustrator e Photoshop"/>
 </p>
 
-<sub><b>C</b> avançado · <b>Java</b> e <b>SQL/MySQL</b> intermediário · <b>Dart</b> básico · UML no draw.io · CLion · Claude e Claude Code · Design (Illustrator e Photoshop) intermediário</sub>
+<sub><b>C</b>, <b>Java</b> e <b>SQL/MySQL</b> intermediário · <b>Dart</b> básico · UML no draw.io · CLion · Claude e Claude Code · Design (Illustrator e Photoshop) intermediário</sub>
 
 ### Projetos
 
 | Projeto | Sobre | Tecnologia |
 | :-- | :-- | :-- |
 | [**Calculadora de álgebra linear**](https://github.com/m3sg/projetofinalATP-AL) | Programa de terminal, feito em dupla, que resolve operações sobre sistemas lineares. | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
-| [**Listas de Algoritmos 2**](https://github.com/m3sg/algoritmos_listas) | Resolução das listas de exercícios da disciplina. | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
 
 ### Contato
 
