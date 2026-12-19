@@ -29,6 +29,8 @@ Estudante de Engenharia de Software no **IFG – Câmpus Inhumas**, em busca do 
 
 | Projeto | Sobre | Tecnologia |
 | :-- | :-- | :-- |
+| [**Analisador léxico e sintático**](https://github.com/m3sg/AnalisadorSintatico) | Analisador, feito em dupla, que valida programas escritos numa linguagem própria em português. O léxico foi escrito à mão, sem bibliotecas de expressões regulares. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| [**CantinaApp**](https://github.com/heitorcavss/projeto-final-poo) | Simulação, no terminal, de um sistema de pré-pedido para uma cantina universitária fictícia, feita em trio na disciplina de Programação Orientada a Objetos. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | [**Calculadora de álgebra linear**](https://github.com/m3sg/projetofinalATP-AL) | Programa de terminal, feito em dupla, que resolve operações sobre sistemas lineares. | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
 
 ### Contato
