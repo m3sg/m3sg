@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Miguel Assis · IFG — Desenvolvimento de Software (C · Java · SQL)">
+  <defs>
+    <!-- Fundo sutil com leve profundidade -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151932"/>
+      <stop offset="55%" stop-color="#171B34"/>
+      <stop offset="100%" stop-color="#1B203D"/>
+    </linearGradient>
+
+    <!-- Fade das linhas do grafo para a direita -->
+    <linearGradient id="branch-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="365" y2="0">
+      <stop offset="0%" stop-color="#3E4775" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#3E4775" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#171B34" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Transição laranja -> azul no merge -->
+    <linearGradient id="orange-merge" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F28C28"/>
+      <stop offset="68%" stop-color="#F28C28"/>
+      <stop offset="100%" stop-color="#5B5368"/>
+    </linearGradient>
+
+    <!-- Brilho discreto no nó laranja -->
+    <radialGradient id="orange-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F28C28" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F28C28" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Clipe com cantos arredondados -->
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base -->
+    <rect width="1200" height="280" fill="url(#bg-grad)"/>
+
+    <!-- Grafo Git à esquerda -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Linha principal (y=140) -->
+      <path d="M 0 140 L 365 140" stroke="url(#branch-fade)" stroke-width="2.6"/>
+
+      <!-- Branch superior intermediária (sai em x=45, sobe para y=98, faz merge em x=235) -->
+      <path d="M 48 140 C 74 140, 78 98, 108 98 L 194 98 C 218 98, 222 140, 246 140" stroke="#3E4775" stroke-width="2.4" stroke-opacity="0.72"/>
+
+      <!-- Branch superior mais alta (sai em x=142 de y=98, sobe para y=58, fade à direita) -->
+      <path d="M 142 98 C 166 98, 172 58, 198 58 L 365 58" stroke="url(#branch-fade)" stroke-width="2.4"/>
+
+      <!-- Branch inferior principal (sai em x=48, desce para y=184) -->
+      <path d="M 48 140 C 74 140, 78 184, 108 184 L 240 184" stroke="#3E4775" stroke-width="2.5" stroke-opacity="0.82"/>
+
+      <!-- Branch inferior mais baixa (sai em x=145 de y=184, desce para y=224, fade à direita) -->
+      <path d="M 145 184 C 168 184, 174 224, 200 224 L 365 224" stroke="url(#branch-fade)" stroke-width="2.4"/>
+
+      <!-- Merge de destaque em laranja (de y=184 para y=140) -->
+      <path d="M 240 184 C 276 184, 282 140, 314 140" stroke="url(#orange-merge)" stroke-width="3.2"/>
+    </g>
+
+    <!-- Nós (commits) em azul-acinzentado -->
+    <g fill="#455084">
+      <!-- Linha principal -->
+      <circle cx="36" cy="140" r="6"/>
+      <circle cx="168" cy="140" r="6"/>
+      <circle cx="314" cy="140" r="6" fill="#4E5990"/>
+
+      <!-- Branch superior alta -->
+      <circle cx="204" cy="58" r="6"/>
+      <circle cx="256" cy="58" r="6"/>
+      <circle cx="314" cy="58" r="6" fill-opacity="0.7"/>
+
+      <!-- Branch inferior média -->
+      <circle cx="96" cy="184" r="6"/>
+      <circle cx="136" cy="184" r="6"/>
+      <circle cx="202" cy="184" r="6"/>
+
+      <!-- Branch inferior baixa -->
+      <circle cx="204" cy="224" r="6"/>
+      <circle cx="276" cy="224" r="6" fill-opacity="0.78"/>
+    </g>
+
+    <!-- Nó laranja em destaque -->
+    <circle cx="240" cy="184" r="22" fill="url(#orange-glow)"/>
+    <circle cx="240" cy="184" r="8.5" fill="#F28C28"/>
+
+    <!-- Textos alinhados à direita do grafo -->
+    <g transform="translate(418, 0)">
+      <!-- Eyebrow -->
+      <text x="0" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="400" letter-spacing="1.2" fill="#C4CCE4">
+        miguel assis <tspan fill="#F28C28" font-weight="700">·</tspan> IFG
+      </text>
+
+      <!-- Título principal -->
+      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.6" fill="#FFFFFF">
+        Desenvolvimento de <tspan fill="#F28C28">Software</tspan>
+      </text>
+
+      <!-- Stack principal -->
+      <text x="0" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="400" letter-spacing="1.4" fill="#C4CCE4">
+        C <tspan fill="#F28C28" font-weight="700">·</tspan> Java <tspan fill="#F28C28" font-weight="700">·</tspan> SQL
+      </text>
+    </g>
+  </g>
+
+  <!-- Borda sutil para definição tanto no tema claro quanto no escuro -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" ry="14" fill="none" stroke="#2D3560" stroke-width="1"/>
+</svg>
